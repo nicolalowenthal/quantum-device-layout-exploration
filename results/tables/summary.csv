@@ -1,0 +1,2 @@
+candidate_count,valid_count,invalid_count,best_total_score,best_resonator_freq_ghz,best_transmon_freq_proxy_ghz,best_detuning_ghz,best_impedance_ohm,best_candidate_id,mean_robustness,mean_valid_ratio_under_perturbation
+48,32,16,0.9653,6.5303,4.9259,1.6044,50.2232,30,0.7331416666666666,0.7291666666666666

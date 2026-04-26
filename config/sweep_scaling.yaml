@@ -1,0 +1,15 @@
+# Slightly more conservative geometry set for scaling-oriented exploration
+pad_width: [220.0, 280.0]
+pad_height: [140.0, 180.0]
+pad_gap: [25.0, 35.0]
+resonator_length: [4800.0, 5400.0]
+cpw_width: [12.0, 16.0]
+cpw_gap: [8.0, 10.0]
+coupler_gap: [16.0, 24.0]
+feedline_gap: 28.0
+min_spacing: 6.0
+min_width: 6.0
+substrate_epsilon_r: 11.45
+coupling_finger_length: 90.0
+fabrication_bias_sigma: 1.0
+robustness_trials: 40

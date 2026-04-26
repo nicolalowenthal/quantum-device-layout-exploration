@@ -1,0 +1,21 @@
+check,passed,details
+frequency decreases with resonator length,True,"4600→6.530, 5400→5.563"
+coupling decreases with coupler gap,True,"8→1.828, 18→0.672"
+shunt capacitance increases with pad area,True,"33000→1104.3, 45000→1505.2"
+charging energy proxy decreases with pad area,True,"33000→0.433, 45000→0.317"
+impedance decreases with width at gap 8 µm,True,"4→71.80, 12→52.52, 14→50.22"
+best candidate is geometrically valid,True,"candidate #30, score=0.9653"
+best impedance is near 50 ohm,True,Z0=50.22 Ω
+best resonator frequency is in target readout band,True,f_r=6.530 GHz
+best transmon proxy frequency is in plausible range,True,f_q*=4.926 GHz
+best candidate has positive qubit-resonator detuning,True,Δ=1.604 GHz
+figure exists: layout_examples.png,True,241044
+figure exists: frequency_vs_length.png,True,65836
+figure exists: impedance_vs_geometry.png,True,51986
+figure exists: coupling_vs_gap.png,True,49736
+figure exists: shunt_and_ec_vs_geometry.png,True,93207
+figure exists: cqed_design_map.png,True,71772
+figure exists: robustness_histogram.png,True,32102
+figure exists: score_breakdown_top10.png,True,44035
+figure exists: scaling_overview.png,True,78373
+figure exists: scaling_metrics.png,True,72049

@@ -1,0 +1,15 @@
+# Larger sweep used for deeper inspection (3456 candidates)
+pad_width: [180.0, 240.0, 300.0]
+pad_height: [120.0, 160.0]
+pad_gap: [8.0, 16.0, 28.0, 40.0]
+resonator_length: [4200.0, 5000.0, 5800.0]
+cpw_width: [6.0, 10.0, 14.0, 18.0]
+cpw_gap: [4.0, 8.0, 12.0]
+coupler_gap: [4.0, 8.0, 16.0, 24.0]
+feedline_gap: 24.0
+min_spacing: 6.0
+min_width: 6.0
+substrate_epsilon_r: 11.45
+coupling_finger_length: 80.0
+fabrication_bias_sigma: 1.5
+robustness_trials: 24

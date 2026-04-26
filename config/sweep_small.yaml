@@ -1,0 +1,16 @@
+# Default rerun config: small enough for GitHub smoke tests, but wide enough to include
+# both valid and invalid candidates. Typical runtime is on the order of tens of seconds.
+pad_width: [220.0, 300.0]
+pad_height: [150.0]
+pad_gap: [16.0, 32.0]
+resonator_length: [4600.0, 5400.0]
+cpw_width: [4.0, 12.0, 14.0]
+cpw_gap: [8.0]
+coupler_gap: [8.0, 18.0]
+feedline_gap: 24.0
+min_spacing: 6.0
+min_width: 6.0
+substrate_epsilon_r: 11.45
+coupling_finger_length: 92.0
+fabrication_bias_sigma: 1.4
+robustness_trials: 4

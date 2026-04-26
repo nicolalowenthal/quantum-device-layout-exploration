@@ -1,0 +1,14 @@
+pad_width: 240.0
+pad_height: 160.0
+pad_gap: 16.0
+resonator_length: 5000.0
+cpw_width: 14.0
+cpw_gap: 8.0
+coupler_gap: 16.0
+feedline_gap: 24.0
+min_spacing: 6.0
+min_width: 6.0
+substrate_epsilon_r: 11.45
+coupling_finger_length: 80.0
+fabrication_bias_sigma: 1.5
+robustness_trials: 24
