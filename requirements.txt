@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+scipy
+shapely
+pyyaml
+gdstk
+jupyter
